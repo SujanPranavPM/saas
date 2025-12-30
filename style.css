@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+
+:root{
+    --primary: #2563eb;
+    --secondary: #22c55e;
+    --accent: #f1f5ff;
+    --dark: #0f172a;
+    --gray: #64748b;
+    --light: #f8fafc;
+}
+
+
+body{
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.header{
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo{
+    font-weight: 700;
+    color: var(--primary);
+}
+
+nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.btn-outline{
+    padding: 6px 14px;
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+    color: var(--primary);
+}
+
+
+.hero{
+    padding: 80px 0;
+    background: linear-gradient(180deg, #ffffff, var(--accent));
+}
+
+.hero-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text{
+    max-width: 500px;
+}
+
+.hero-text h1{
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-text p{
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.actions button{
+    padding: 12px 22px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-primary{
+    background-color: var(--primary);
+    color: white;
+    margin-right: 10px;
+}
+
+.btn-primary:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.3);
+}
+
+.btn-secondary{
+    background-color: #e0e7ff;
+    color: var(--primary);
+}
+
+.btn-secondary:hover{
+    transform: translateY(-3px);
+}
+
+
+.hero-card{
+    background-color: white;
+    padding: 30px;
+    width: 260px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.hero-card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 25px 45px rgba(37,99,235,0.25);
+}
+
+
+.features{
+    background-color: white;
+    padding: 60px 0;
+}
+
+.feature-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature{
+    padding: 25px;
+    border-radius: 12px;
+    background-color: var(--light);
+    transition: 0.3s;
+}
+
+.feature h4{
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.feature p{
+    color: var(--gray);
+}
+
+
+.feature:hover{
+    transform: translateY(-8px);
+    background-color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+.footer{
+    padding: 20px 0;
+    text-align: center;
+    color: var(--gray);
+}
